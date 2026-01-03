@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+
+html, body, #root { height: 100%; }
+
+body {
+  background: #09090b; /* zinc-950 */
+  color: #f4f4f5;      /* zinc-100 */
+}
